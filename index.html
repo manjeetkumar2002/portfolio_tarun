@@ -9,14 +9,50 @@
    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 <body>
-    <div id="header">
+    <header>
+         <!-- header -->
+    <div id="header" class="header-container">
         <!--humberger icon -->
         <div id="menu-icon">
             <i class="fa-solid fa-bars"></i>
         </div>
+        <!-- profile menu -->
+        <div id="menu">
+            <i id="hide-menu" class="fa-solid fa-x"></i>
+            <img class="menu-image" src="./images/hero-image.webp" alt="profile">
+            <h2 class="menu-author">Alex Smith</h2>
+            <div class="social-icons-container">
+                    <div class="social-icon">
+                        <i class="icon fa-brands fa-twitter"></i>
+                    </div>
+                    <div class="social-icon">
+                        <i class="icon fa-brands fa-linkedin"></i>
+                    </div>
+                    <div class="social-icon">
+                        <i class="icon fa-brands fa-github"></i>
+                    </div>
+                    <div class="social-icon">
+                        <i class="icon fa-brands fa-instagram"></i>
+                    </div>
+                    <div class="social-icon">
+                        <i class="icon fa-brands fa-instagram"></i>
+                    </div>
+            </div>
+            <div class="navigation">
+                <nav>
+                    <a href="#Home">Home</a>
+                    <a href="#About">About</a>
+                    <a href="#Resume">Resume</a>
+                    <a href="#Portfolio">Portfolio</a>
+                    <a href="#Services">Services</a>
+                    <a href="#Dropdown">Dropdown</a>
+                    <a href="#Contact">Contact</a>
+                </nav>
+            </div>
+        </div>
     </div>
-
-    <div class="hero-container">
+    <!-- hero section -->
+    <div id="hero" class="hero-container">
         <div class="hero-content">
             <!-- left div -->
             <div class="hero-information">
@@ -58,22 +94,27 @@
             </div>
              <!-- right div -->
             <div class="hero-image-container">
-                <img class="hero-image" src="./images/hero-image.webp" alt="hero-image" loading="lazy">
-                <div class="skill">
-                  <i class="fa-solid fa-palette"></i>
-                    <p>UI/UX Design</p>
-                </div>
-                <div class="skill">
-                 <i class="fa-solid fa-bolt-lightning"></i>
-                    <p>Creative Ideas</p>
-                </div>
-                <div class="skill">
-                  <i class="fa-solid fa-code"></i>
-                    <p>Development</p>
+                <div class="hero-image-content">
+                     <img class="hero-image" src="./images/hero-image.webp" alt="hero-image" loading="lazy">
+                        <div class="skill">
+                        <i class="fa-solid fa-palette"></i>
+                            <p>UI/UX Design</p>
+                        </div>
+                        <div class="skill">
+                        <i class="fa-solid fa-bolt-lightning"></i>
+                            <p>Creative Ideas</p>
+                        </div>
+                        <div class="skill">
+                        <i class="fa-solid fa-code"></i>
+                            <p>Development</p>
+                        </div>
                 </div>
             </div>
         </div>
     </div>
-    
+    </header>
+   
+    <!-- script -->
+     <script src="./script.js"></script>
 </body>
 </html>
