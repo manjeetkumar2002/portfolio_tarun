@@ -13,12 +13,25 @@
     --bg-color:#ffffff;
     --text-black:#333;
 }
-
-/* Header css */
+body{
+    overflow-x: hidden;
+}
 header{
+    position: relative;
+}
+/* Header css */
+header::before{
+    content: " ";
+    position: absolute;
+    top:0;
+    left: 0;
+    right: 0;
+    bottom: 0;
     background-image: url(./images/hero-background.webp);
     background-size: cover;
     background-repeat: no-repeat;
+    opacity: 0.1;
+    z-index: -1;
 }
 #header{
     display: flex;
@@ -189,6 +202,7 @@ header{
 }
 .skill p{
     color:var(--text-color);
+    font-size: 1rem;
     font-weight: 600;
 }
 
@@ -201,12 +215,12 @@ header{
 .skill:nth-child(3){
     position: absolute;
     bottom: 20%;
-    left: -10%;
+    left: -5%;
 }
 .skill:nth-child(4){
     position: absolute;
     bottom: 30%;
-    right:-100px;
+    right:-45px;
 }
 
 @media (max-width:990px) {
@@ -327,5 +341,189 @@ header{
 @media (max-width:680px) {
     .skill:nth-child(4){
         right: 100;
+    }
+}
+
+/* about css */
+.about-content{
+    max-width: 100%;
+    width: 1280px;
+    margin:0 auto;
+    margin-top: 5rem;
+    margin-bottom: 5rem;
+}
+.about-content .top .header{
+    display: flex;
+    align-items: center;
+}
+.about-content .top .header h3{
+    color:var(--text-color);
+    font-size: 2rem;
+}
+
+.about-content .top p{
+    color:var(--description-color);
+    font-size: 1rem;
+}
+
+.about-content .top .header hr{
+    width: 100px;
+    height: 2px;
+}
+
+.bottom{
+    display: flex;
+    margin-top: 2rem;
+}
+.bottom .about-images-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.about-author-image{
+    width: 270px;
+    height: 270px;
+    border-radius: 50%;
+    border: 5px solid var(--primary-color);
+
+}
+
+.about-author-information,.about-images-container{
+    width: 50%;
+}
+
+.about-author-sign{
+    height: 60px;
+    margin-top: 20px;
+    width: 200px;
+}
+
+.about-images-container p {
+    width: 50%;
+    margin-top: 10px;
+    color: var(--description-color);
+    text-align: center;
+}
+
+.about-author-information .heading{
+    font-size: 2rem;
+    color: var(--text-color);
+    margin-bottom: 20px;
+}
+
+.about-author-information .desc{
+    font-size: 1rem;
+    color: var(--description-color);
+    margin-bottom: 20px;
+}
+
+.about-skills{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.about-skills .about-skill{
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #F0F6FC;
+    padding: 2rem;
+    border: 2px solid #4080ca1e;
+    border-radius:10px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.about-skills .about-skill h3{
+    font-size: 1rem;
+    color: var(--primary-color);
+    font-weight: 400;
+}
+
+.about-skills .about-skill p{
+    font-size: 0.8rem;
+    color: var(--description-color);
+    margin-top: 10px;
+    text-align: center;
+}
+
+.about-skills .about-skill:hover{
+    transform:scale(1.05);
+    box-shadow: 0 10px 25px 
+    color-mix(in srgb, #345d90, transparent 85%);
+}
+.about-skill .icon{
+    font-size: 1rem;
+    background-color: #4080CA;
+    padding: 1rem;
+    border-radius: 50%;
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+
+.education{
+    margin-top: 20px;
+}
+.education .info{
+    padding: 1rem;
+    border-left: 3px solid var(--primary-color);
+    margin-bottom: 20px;
+    display: flex;
+    gap: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.education .info h6{
+    font-size: 1.2rem;
+    color: #13447F;
+}
+.education .info p{
+    font-size: 0.8rem;
+    color:var(--description-color);
+}
+.education .info:hover{
+    background-color: #F0F6FC;
+}
+
+#about .btns-container{
+    display: flex;
+    justify-content: center;
+}
+
+#about .btns-container button{
+    padding: 1rem 1.5rem;
+}
+
+#about  #download-resume{
+    border : 2px solid #4080CA;
+    color: #4080CA;
+    background-color: transparent;
+}
+
+#about  #download-resume:hover{
+    color: white;
+    background-color: #4080CA;
+}
+
+
+
+
+@media (max-width:990px) {
+    #about .bottom{
+        flex-direction: column;
+        align-items: center;
+    }
+    .about-images-container,.about-author-information{
+        width: 70%;
+    }
+    .about-author-information .heading , .about-author-information .desc{
+        text-align: center;
     }
 }
